@@ -14,6 +14,9 @@ See the License for the specific language governing permissions and
 limitations under the License.
 -->
 
+> **Repository note** — This is a personal reference copy of [Hugging Face Transformers](https://github.com/huggingface/transformers). The library and documentation below belong to the upstream contributors. [My own projects are here.](https://github.com/krsatyam90/product-portfolio)
+
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://huggingface.co/datasets/huggingface/documentation-images/raw/main/transformers-logo-dark.svg">
